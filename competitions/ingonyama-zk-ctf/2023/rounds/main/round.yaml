@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: ingonyama-zk-ctf
+edition_year: 2023
+division_id: null
+name: Main
+original_name: '2023'
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2023-05-12'
+  end: '2023-05-15'
+statistics:
+  challenge_count: 3
+  participant_count: 8
+references:
+- title: CTFtime event 1996
+  url: https://ctftime.org/event/1996/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/IngonyamaZK/2023
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null

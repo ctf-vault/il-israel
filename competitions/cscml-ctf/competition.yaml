@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: cscml-ctf
+name: CSCML
+country: IL
+organizer:
+  name: CSCML
+  website: null
+website: https://cscml.zenysec.com/
+description: CSCML is a capture-the-flag competition organised by CSCML. The archive contains 1 edition(s), from 2020 to 2020.
+metadata:
+  established_year: 2020
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/470/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1071
+  url: https://ctftime.org/event/1071/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CSCML
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

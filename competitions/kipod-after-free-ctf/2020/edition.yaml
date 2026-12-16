@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: kipod-after-free-ctf-2020
+competition_id: kipod-after-free-ctf
+year: 2020
+name: KipodAfterFree 2020
+status: completed
+verification: verified
+dates:
+  start: '2020-11-06'
+  end: '2020-11-08'
+statistics:
+  participant_count: 191
+  challenge_count: null
+references:
+- title: CTFtime event 1133
+  url: https://ctftime.org/event/1133/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/KipodAfterFree/2020
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

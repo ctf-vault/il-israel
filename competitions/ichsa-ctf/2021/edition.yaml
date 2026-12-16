@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: ichsa-ctf-2021
+competition_id: ichsa-ctf
+year: 2021
+name: ICHSA 2021
+status: completed
+verification: verified
+dates:
+  start: '2021-05-31'
+  end: '2021-06-02'
+statistics:
+  participant_count: 89
+  challenge_count: null
+references:
+- title: CTFtime event 1359
+  url: https://ctftime.org/event/1359/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ICHSA/2021
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

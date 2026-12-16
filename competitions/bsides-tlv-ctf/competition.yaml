@@ -1,0 +1,42 @@
+schema_version: '1.0'
+id: bsides-tlv-ctf
+name: BSidesTLV
+country: IL
+organizer:
+  name: BSidesTLV
+  website: null
+website: https://bsidestlv.com/ctf/2023/
+description: BSidesTLV is a capture-the-flag competition organised by BSidesTLV. The archive contains 4 edition(s), from 2020 to 2023.
+metadata:
+  established_year: 2020
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/474/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1078
+  url: https://ctftime.org/event/1078/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1403
+  url: https://ctftime.org/event/1403/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1680
+  url: https://ctftime.org/event/1680/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2008
+  url: https://ctftime.org/event/2008/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BSidesTLV
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

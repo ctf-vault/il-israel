@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: ichsa-ctf
+name: ICHSA
+country: IL
+organizer:
+  name: ICHSA
+  website: https://ichsa.sise.bgu.ac.il/
+website: https://ichsa.ctf.today/
+description: ICHSA is a capture-the-flag competition organised by ICHSA. The archive contains 1 edition(s), from 2021 to 2021.
+metadata:
+  established_year: 2021
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/630/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1359
+  url: https://ctftime.org/event/1359/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ICHSA
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
